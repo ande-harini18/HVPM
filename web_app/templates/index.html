@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vehicle Predictive Maintenance System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .status {
+            padding: 20px;
+            background-color: #f5f5f5;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Vehicle Predictive Maintenance System</h1>
+        
+        <div class="status">
+            <h2>System Status</h2>
+            <p>The Vehicle Predictive Maintenance System is running successfully.</p>
+            <p>This is a simple version of the application deployed on Vercel.</p>
+        </div>
+        
+        <h2>API Endpoints:</h2>
+        <ul>
+            <li><strong>/data</strong> - Get current data for all components</li>
+            <li><strong>/predictions</strong> - Get predictions for all components</li>
+            <li><strong>/component/{component}</strong> - Get data for a specific component</li>
+            <li><strong>/alerts</strong> - Get alerts</li>
+        </ul>
+        
+        <h2>Components Monitored:</h2>
+        <ul>
+            <li><strong>Brakes</strong> - Pad thickness, rotor thickness, brake fluid level</li>
+            <li><strong>Battery</strong> - Voltage, charge level, health</li>
+            <li><strong>Tyres</strong> - Pressure, tread depth, alignment</li>
+            <li><strong>Engine</strong> - Temperature, oil level, performance</li>
+            <li><strong>Fuel</strong> - Level, efficiency, quality</li>
+            <li><strong>Maintenance Costs</strong> - Monthly, yearly, unexpected repairs</li>
+        </ul>
+    </div>
+</body>
+</html> 
